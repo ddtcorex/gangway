@@ -8,7 +8,7 @@ tsconfig.json
 esbuild.js
 vitest.config.ts
 .github/**
-.superpowers/**
+.maestro-build/**
 .vscode-test/**
 docs/**
 scripts/**
