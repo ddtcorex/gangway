@@ -116,9 +116,8 @@ pnpm run build:e2e && pnpm run test:e2e   # needs docker sftp + display (xvfb in
   nonce on every load, validate incoming messages, never prefill secrets.
 - **Tests live with the code** — `test/<area>/<file>.test.ts` mirrors
   `src/`; a fix without a regression test is incomplete (see `docs/testing.md`).
-- **Superpowers workflow** for non-trivial changes: `brainstorming` →
-  `writing-plans` → `executing-plans` (strict TDD: RED → GREEN per task,
-  one commit per task).
+- **3-phase workflow** for non-trivial changes: brainstorm, plan, execute
+  (strict TDD: RED then GREEN per task, one commit per task).
 
 ## QA & CI
 
